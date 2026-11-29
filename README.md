@@ -8,6 +8,8 @@ This is a rendered fallback. Keep the original editable paint project and masks 
 
 ## Attribution
 
+The [woodland kit and planting](woodland/README.md) use Low Poly Forest Tree Pack by 99.Miles under Creative Commons Attribution 4.0. See that directory for adaptation details and source links.
+
 Contains Environment Agency LiDAR terrain data © Environment Agency, made available under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 Road, path and water outlines contain © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database Licence. The railway planned for this world is fictional.

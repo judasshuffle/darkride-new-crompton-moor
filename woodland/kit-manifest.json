@@ -1,0 +1,214 @@
+[
+  {
+    "key": "pine-detail-small",
+    "file": "kit/pine-detail-small.gltf",
+    "sourceObjects": [
+      "Tree_Trunk_01",
+      "Tree_Branches_01.001"
+    ],
+    "dimensions": [
+      5.9119873046875,
+      10.33758544921875,
+      5.46484375
+    ],
+    "triangles": 624
+  },
+  {
+    "key": "pine-detail-tall",
+    "file": "kit/pine-detail-tall.gltf",
+    "sourceObjects": [
+      "Tree_Trunk_01.001",
+      "Tree_Branches_01"
+    ],
+    "dimensions": [
+      7.80810546875,
+      25.412519454956055,
+      7.487060546875
+    ],
+    "triangles": 630
+  },
+  {
+    "key": "pine-detail-wide",
+    "file": "kit/pine-detail-wide.gltf",
+    "sourceObjects": [
+      "Tree_Trunk_01.002",
+      "Tree_Branches_01.002"
+    ],
+    "dimensions": [
+      10.06298828125,
+      18.458087921142578,
+      10.0689697265625
+    ],
+    "triangles": 624
+  },
+  {
+    "key": "fir-detail",
+    "file": "kit/fir-detail.gltf",
+    "sourceObjects": [
+      "Tree_Trunk_02",
+      "Tree_Branches_02"
+    ],
+    "dimensions": [
+      6.615398406982422,
+      11.866035461425781,
+      7.6620330810546875
+    ],
+    "triangles": 285
+  },
+  {
+    "key": "atlas-000",
+    "file": "kit/atlas-000.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas"
+    ],
+    "dimensions": [
+      6.966220855712891,
+      26.01339340209961,
+      7.048675537109375
+    ],
+    "triangles": 109
+  },
+  {
+    "key": "atlas-001",
+    "file": "kit/atlas-001.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.001"
+    ],
+    "dimensions": [
+      11.400596618652344,
+      29.263961791992188,
+      11.400604248046875
+    ],
+    "triangles": 101
+  },
+  {
+    "key": "atlas-002",
+    "file": "kit/atlas-002.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.002"
+    ],
+    "dimensions": [
+      7.430793762207031,
+      18.222225189208984,
+      7.4366607666015625
+    ],
+    "triangles": 36
+  },
+  {
+    "key": "atlas-003",
+    "file": "kit/atlas-003.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.003"
+    ],
+    "dimensions": [
+      6.688253402709961,
+      26.013397216796875,
+      7.048675537109375
+    ],
+    "triangles": 109
+  },
+  {
+    "key": "atlas-004",
+    "file": "kit/atlas-004.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.004"
+    ],
+    "dimensions": [
+      11.400596618652344,
+      24.544544219970703,
+      11.40057373046875
+    ],
+    "triangles": 109
+  },
+  {
+    "key": "atlas-005",
+    "file": "kit/atlas-005.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.005"
+    ],
+    "dimensions": [
+      8.864757537841797,
+      33.26818084716797,
+      8.55352783203125
+    ],
+    "triangles": 109
+  },
+  {
+    "key": "atlas-006",
+    "file": "kit/atlas-006.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.006"
+    ],
+    "dimensions": [
+      6.099147796630859,
+      25.775287628173828,
+      6.06976318359375
+    ],
+    "triangles": 117
+  },
+  {
+    "key": "atlas-007",
+    "file": "kit/atlas-007.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.007"
+    ],
+    "dimensions": [
+      6.497562408447266,
+      26.01339340209961,
+      6.5157928466796875
+    ],
+    "triangles": 109
+  },
+  {
+    "key": "atlas-009",
+    "file": "kit/atlas-009.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.009"
+    ],
+    "dimensions": [
+      3.611530303955078,
+      5.506782531738281,
+      3.6115264892578125
+    ],
+    "triangles": 40
+  },
+  {
+    "key": "atlas-010",
+    "file": "kit/atlas-010.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.010"
+    ],
+    "dimensions": [
+      3.1969833374023438,
+      2.241741180419922,
+      2.6468963623046875
+    ],
+    "triangles": 92
+  },
+  {
+    "key": "atlas-011",
+    "file": "kit/atlas-011.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.011"
+    ],
+    "dimensions": [
+      1.827423095703125,
+      2.0384902954101562,
+      1.4178924560546875
+    ],
+    "triangles": 24
+  },
+  {
+    "key": "atlas-012",
+    "file": "kit/atlas-012.gltf",
+    "sourceObjects": [
+      "Background_Tree_Atlas.012"
+    ],
+    "dimensions": [
+      3.1399192810058594,
+      2.5766868591308594,
+      2.7925872802734375
+    ],
+    "triangles": 67
+  }
+]
