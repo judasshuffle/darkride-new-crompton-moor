@@ -1,5 +1,11 @@
 # Fictional Mallard circuit
 
+## Optional chimney chuffs
+
+[chimney-chuffs.js](chimney-chuffs.js) is a server entity script for a single small `ParticleEffect` parented to the locomotive. Its `ncmChimney` userData holds `version:1`, `enabled:true`, `locomotiveID`, `expectedLocomotiveName`, and `trackID`. It checks the model and native track, reads `trainSpeed`, and alternates short emission bursts with clear gaps. Cadence rises with speed and is capped at5.5visual puffs/second so separate puffs remain readable; this is an artistic effect rather than an exact six-exhaust-beats-per-wheel-revolution simulation. Stationary engines emit a quiet wisp. The emitter uses at most128particles, fades after3.5seconds, and trails in world space while the train moves. No audio is added.
+
+The effect changes only its own emission properties. Removing that one named particle entity removes both smoke and controller; it does not alter the model, wheel script, driving controls or route. The soft fog sprite is reused from the existing domain asset collection. World-specific deployment IDs remain private.
+
 A continuous 13.2 km circuit following Longworth Road past Delph Reservoir, Stones Bank Road, Blackburn Road, a fictional northern connector to Greens Arms Road, High Street through Chapeltown, Chapeltown Road, Bromley Cross and Darwen Road back to Blackburn Road.
 
 The alignment is a creative railway for Darkride. Road bends are softened for rolling stock, and short bends at the northern and southern crop edges are brought inside the terrain. The terrain itself is unchanged. The profile uses a smooth upper envelope over the LiDAR surface, with embankments and viaduct supports under the raised track bed.
