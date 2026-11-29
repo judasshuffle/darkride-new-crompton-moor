@@ -1,6 +1,9 @@
 // Click the platform sign to ride the locomotive. X returns to the platform.
 (function () {
     var id, config;
+    function readConfig() {
+        try { return JSON.parse(Entities.getEntityProperties(id, ['userData']).userData).ncmBoarding; } catch (e) { return null; }
+    }
     function leave(event) {
         if (!config || String(event.text || '').toLowerCase() !== 'x' || String(MyAvatar.parentID) !== config.driverID) return;
         var sign = Entities.getEntityProperties(id, ['position']);
@@ -9,17 +12,21 @@
     }
     this.preload = function (entityID) {
         id = entityID;
-        try { config = JSON.parse(Entities.getEntityProperties(id, ['userData']).userData).ncmBoarding; } catch (e) { return; }
-        if (config) Controller.keyPressEvent.connect(leave);
+        config = readConfig();
+        Controller.keyPressEvent.connect(leave);
+        print('NCM_BOARDING_READY '+id+' configured='+Boolean(config));
     };
     this.clickDownOnEntity = function (entityID, event) {
-        if (!config || event.isLeftButton === false) return;
+        config = readConfig();
+        print('NCM_BOARDING_CLICK '+id+' configured='+Boolean(config));
+        if (!config) return;
         var train = Entities.getEntityProperties(config.driverID, ['type','position']);
+        print('NCM_BOARDING_TRAIN '+String(train.type));
         if (train.type !== 'Box') return;
         MyAvatar.parentID = config.driverID;
         MyAvatar.localPosition = {x:0,y:3.5,z:3};
         MyAvatar.localOrientation = Quat.IDENTITY;
         Camera.mode = 'third person';
     };
-    this.unload = function () { if (config) Controller.keyPressEvent.disconnect(leave); };
+    this.unload = function () { Controller.keyPressEvent.disconnect(leave); };
 });

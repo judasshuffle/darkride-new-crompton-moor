@@ -1,6 +1,6 @@
 # Fictional Mallard circuit
 
-A continuous 13.23 km circuit following Longworth Road past Delph Reservoir, Stones Bank Road, Blackburn Road, a fictional northern connector to Greens Arms Road, High Street through Chapeltown, Chapeltown Road, Bromley Cross and Darwen Road back to Blackburn Road.
+A continuous 13.2 km circuit following Longworth Road past Delph Reservoir, Stones Bank Road, Blackburn Road, a fictional northern connector to Greens Arms Road, High Street through Chapeltown, Chapeltown Road, Bromley Cross and Darwen Road back to Blackburn Road.
 
 The alignment is a creative railway for Darkride. Road bends are softened for rolling stock, and short bends at the northern and southern crop edges are brought inside the terrain. The terrain itself is unchanged. The profile uses a smooth upper envelope over the LiDAR surface, with embankments and viaduct supports under the raised track bed.
 
