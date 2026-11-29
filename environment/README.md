@@ -2,6 +2,16 @@
 
 Sky and reflection map: [Autumn Field (Pure Sky)](https://polyhaven.com/a/autumn_field_puresky), original photography by **Sergej Majboroda**, sky edit by **Jarod Guest**, from Poly Haven under [CC0](https://polyhaven.com/license).
 
-The 2K Radiance HDR is unchanged from the published source. A tone-mapped JPEG version supplies the visible sky and reflections for compatibility with the current viewer. The lighting preset uses its sun position (approximately 29 degrees above the horizon), warm direct sunlight, cooler sky reflections, restrained bloom and light atmospheric perspective. It is a fixed pleasant autumn day rather than a live weather simulation.
+The 2K Radiance HDR is unchanged from the published source. A tone-mapped JPEG version supplies the visible sky and reflections for compatibility with the current viewer. The static lighting preset retains the original warm autumn daylight for restoration.
 
 The regional zone covers the terrain and railway with a margin and uses Darkride's **Cull Outside** mode while the viewer is inside it. The world-specific zone ID and private deployment records are excluded from this repository.
+
+## Shared 30-minute day and night
+
+[day-night.js](day-night.js) runs as a server entity script on the regional zone. A complete day and night takes 1,800 real seconds. Everyone sees the same time, calculated from a persisted epoch, so reconnecting or restarting the script does not reset the clock.
+
+Sunlight, ambient light, sky tint, haze and bloom change gradually. The sky changes near minimum brightness at twilight. Gaslight point lights fade on at dusk and off after dawn. Lamp models and manually adjusted building positions are left alone. The cycle does not use procedural shaders.
+
+Night sky: [Moonlit Golf](https://polyhaven.com/a/moonlit_golf), **Greg Zaal**, [CC0](https://polyhaven.com/license). The original tone-mapped JPEG is retained unchanged. The sky and lighting are an artistic cycle, not an astronomical or live-weather simulation.
+
+The zone's `ncmDayNight` userData supplies `version: 1`, `enabled`, `cycleSeconds`, `epochMS`, `startHour`, `daySkyURL`, `nightSkyURL`, `nightLightIntensity`, and a list of explicitly named light IDs. Each light is checked for its expected name and type; missing or deleted trial lights are skipped and never recreated. A temporary `previewHour` can be used for inspection and must be removed for the clock to advance. Private inverse property edits preserve the static autumn preset and original gaslight settings.
