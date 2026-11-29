@@ -1,0 +1,54 @@
+{
+  "schema": "bedford-stone-trial-v1",
+  "namePrefix": "TRIAL Bedford 1900",
+  "centerBNG": [
+    370972.906341235,
+    414982.2530609052
+  ],
+  "radiusMeters": 402.336,
+  "worldAnchor": [
+    190.90634123497875,
+    8000,
+    -147.25306090520462
+  ],
+  "foundations": {
+    "min": [
+      -145.1375732421875,
+      -10.896332740783691,
+      -262.36199951171875
+    ],
+    "max": [
+      145.1375732421875,
+      10.896332740783691,
+      262.36199951171875
+    ],
+    "dimensions": [
+      290.275146484375,
+      21.792665481567383,
+      524.7239990234375
+    ],
+    "triangles": 500,
+    "file": "foundations.gltf",
+    "center": [
+      -140.45420594271854,
+      90.34324670419659,
+      -50.66270911131869
+    ]
+  },
+  "sources": [
+    "https://maps.nls.uk/geo/explore/#zoom=16&lat=53.631&lon=-2.4405&layers=6",
+    "https://www.bolton.gov.uk/downloads/file/868/egerton-conservation-area-appraisal"
+  ],
+  "scope": "Selected old stone frontages and pub-site placeholders; no originals changed. Assets deliberately reused and rotated; not a building-by-building historical survey.",
+  "buildingCount": 50,
+  "gaslightCount": 20,
+  "assetUse": {
+    "stone-village-house": 3,
+    "stone-cottage-b": 12,
+    "stone-cottage-c": 12,
+    "stone-cottage-d": 12,
+    "stone-cottage-a": 11
+  },
+  "reversed": 17,
+  "quarterTurns": 1
+}
