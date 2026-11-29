@@ -12,7 +12,9 @@ The regional zone covers the terrain and railway with a margin and uses Darkride
 
 Sunlight, ambient light, sky tint, haze and bloom change gradually. The sky changes near minimum brightness at twilight. Gaslight point lights fade on at dusk and off after dawn. Lamp models and manually adjusted building positions are left alone. The cycle does not use procedural shaders.
 
-Night sky: [Moonlit Golf](https://polyhaven.com/a/moonlit_golf), **Greg Zaal**, [CC0](https://polyhaven.com/license). The original tone-mapped JPEG is retained unchanged. The sky and lighting are an artistic cycle, not an astronomical or live-weather simulation.
+Night sky: [open-night-sky.jpg](open-night-sky.jpg), generated with the built-in image-generation tool as a seamless equirectangular open sky with sparse stars, subtle clouds and no landscape or trees. The earlier [Moonlit Golf](https://polyhaven.com/a/moonlit_golf) panorama by **Greg Zaal**, [CC0](https://polyhaven.com/license), is retained as an unused alternative. The sky and lighting are an artistic cycle, not an astronomical or live-weather simulation.
+
+Generation prompt: natural open autumn night sky only; seamless 360 by 180 degree equirectangular projection, sparse tiny stars, deep navy zenith, slightly lighter blue at the central horizon, quiet lower hemisphere, faint wispy clouds; no trees, land, buildings, lights, large moon, galaxy or text.
 
 The zone's `ncmDayNight` userData supplies `version: 1`, `enabled`, `cycleSeconds`, `epochMS`, `startHour`, `daySkyURL`, `nightSkyURL`, `nightLightIntensity`, and `lightRegistryRoots`. Each group's description holds a small registry of explicit light IDs. Each light is checked for type, naming/tag and ancestry; missing or deleted trial lights are skipped and never recreated. A temporary `previewHour` can be used for inspection and must be removed for the clock to advance. Private inverse property edits preserve the static autumn preset and original gaslight settings.
 
