@@ -1,0 +1,62 @@
+{
+  "schema": "ncm-autumn-environment-v1",
+  "name": "NCM Fresh Autumn Day",
+  "center": [
+    0,
+    8400,
+    0
+  ],
+  "dimensions": [
+    6500,
+    1700,
+    4000
+  ],
+  "skyFile": "autumn-field-puresky-2k.hdr",
+  "keyLight": {
+    "color": {
+      "red": 255,
+      "green": 240,
+      "blue": 213
+    },
+    "intensity": 2.4,
+    "direction": {
+      "x": -0.5157893291448692,
+      "y": -0.487550160148436,
+      "z": -0.7044545473481736
+    },
+    "castShadows": true,
+    "shadowBias": 0.35,
+    "shadowMaxDistance": 350
+  },
+  "ambientIntensity": 0.65,
+  "haze": {
+    "hazeRange": 10000,
+    "hazeColor": {
+      "red": 194,
+      "green": 216,
+      "blue": 232
+    },
+    "hazeGlareColor": {
+      "red": 255,
+      "green": 241,
+      "blue": 218
+    },
+    "hazeEnableGlare": true,
+    "hazeGlareAngle": 12,
+    "hazeAltitudeEffect": false,
+    "hazeBackgroundBlend": 0.1,
+    "hazeAttenuateKeyLight": false
+  },
+  "bloom": {
+    "bloomIntensity": 0.04,
+    "bloomThreshold": 0.95,
+    "bloomSize": 0.25
+  },
+  "toneMappingMode": "filmic",
+  "toneMapping": {
+    "exposure": 0.2
+  },
+  "zoneCullingMode": "outside",
+  "source": "https://polyhaven.com/a/autumn_field_puresky",
+  "license": "CC0"
+}
