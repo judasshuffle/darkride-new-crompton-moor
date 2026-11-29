@@ -51,6 +51,19 @@
                 if(now-checkedAt>30000 || !checkedAt) {
                     checkedAt=now;checkedLights=[];lastLight=null;
                     (c.lights||[]).forEach(function(l){var q=Entities.getEntityProperties(l.id,['type','name']);if(q.type==='Light'&&q.name===l.expectedName)checkedLights.push(l.id);});
+                    (c.lightRegistryRoots||[]).forEach(function(root){
+                        var r=Entities.getEntityProperties(root,['description']), registry=JSON.parse(r.description||'{}');
+                        if(registry.ncmDayNightRegistry!==1)return;
+                        (registry.lightIDs||[]).forEach(function(id){
+                            var q=Entities.getEntityProperties(id,['type','name','parentID','userData']);
+                            if(q.type!=='Light'||!q.name)return;
+                            var tagged=(q.name.indexOf('TRIAL Bedford 1900')===0&&String(q.userData).indexOf('bedford-stone-trial-20261129-v1')>=0)||(q.name.indexOf('NCM Autumn Cycle')===0&&String(q.userData).indexOf('ncmDayNightLamp')>=0);
+                            if(!tagged)return;
+                            var parent=String(q.parentID),depth=0;
+                            while(parent!==root&&depth++<4){var a=Entities.getEntityProperties(parent,['parentID']);if(!a.parentID)break;parent=String(a.parentID);}
+                            if(parent===root&&checkedLights.indexOf(id)<0)checkedLights.push(id);
+                        });
+                    });
                 }
                 if(lastLight!==s.lightIntensity){
                     checkedLights.forEach(function(id){Entities.editEntity(id,{visible:s.lightIntensity>0.01,intensity:s.lightIntensity,color:{red:255,green:194,blue:117}});});
