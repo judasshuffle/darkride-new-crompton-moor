@@ -11,7 +11,7 @@
     1700,
     4000
   ],
-  "skyFile": "autumn-field-puresky-2k.hdr",
+  "skyFile": "autumn-day-sky.jpg",
   "keyLight": {
     "color": {
       "red": 255,
@@ -30,7 +30,7 @@
   },
   "ambientIntensity": 0.65,
   "haze": {
-    "hazeRange": 10000,
+    "hazeRange": 16000,
     "hazeColor": {
       "red": 194,
       "green": 216,
@@ -42,9 +42,9 @@
       "blue": 218
     },
     "hazeEnableGlare": true,
-    "hazeGlareAngle": 12,
+    "hazeGlareAngle": 8,
     "hazeAltitudeEffect": false,
-    "hazeBackgroundBlend": 0.1,
+    "hazeBackgroundBlend": 0.94,
     "hazeAttenuateKeyLight": false
   },
   "bloom": {
@@ -58,5 +58,6 @@
   },
   "zoneCullingMode": "outside",
   "source": "https://polyhaven.com/a/autumn_field_puresky",
-  "license": "CC0"
+  "license": "CC0",
+  "ambientFile": "autumn-day-sky.jpg"
 }
