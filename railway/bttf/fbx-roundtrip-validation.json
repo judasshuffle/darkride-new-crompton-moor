@@ -1,0 +1,34 @@
+[
+  {
+    "component": "locomotive",
+    "maxErrorMetres": 1.719260808386025e-06
+  },
+  {
+    "component": "front-truck",
+    "maxErrorMetres": 4.655271652609372e-07
+  },
+  {
+    "component": "tender",
+    "maxErrorMetres": 6.419616624953051e-07
+  },
+  {
+    "component": "tender-truck-rear",
+    "maxErrorMetres": 4.7520455837002373e-07
+  },
+  {
+    "component": "tender-truck-front",
+    "maxErrorMetres": 4.2981520209650625e-07
+  },
+  {
+    "component": "mechanisms",
+    "maxErrorMetres": 8.344650268554688e-07
+  },
+  {
+    "component": "tender-mechanisms",
+    "maxErrorMetres": 2.4755667027420714e-07
+  },
+  {
+    "component": "accordion",
+    "maxErrorMetres": 1.0746994405508303e-07
+  }
+]

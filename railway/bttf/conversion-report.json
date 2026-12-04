@@ -1,0 +1,471 @@
+{
+  "scale": 2.344388171867342,
+  "gauge": 1.435,
+  "railSourceZ": -0.0357,
+  "frames": [
+    0,
+    60
+  ],
+  "sourceObjects": 89,
+  "addedSmallWheelCycles": [
+    "BTTF_WheelFront01",
+    "BTTF_WheelFront01.001",
+    "BTTF_WheelFront01.004",
+    "BTTF_WheelFront01.002",
+    "BTTF_WheelFront01.003",
+    "BTTF_WheelFront01.005",
+    "BTTF_WheelFront01.006"
+  ],
+  "components": [
+    {
+      "name": "locomotive",
+      "file": "locomotive.fbx",
+      "sourceObjects": [
+        "BTTF_Loco",
+        "BTTF_Wheel01",
+        "BTTF_Rod01",
+        "BTTF_Rod02",
+        "BTTF_Wheel02",
+        "BTTF_Wheel03",
+        "BTTF_Emission",
+        "BTTF_Body.002",
+        "BTTF_Rod_01",
+        "BTTF_Rod02.001",
+        "BTTF_Rod03",
+        "BTTF_Body.005",
+        "BTTF_Body.006",
+        "BTTF_Body.007",
+        "BTTF_Body.008",
+        "BTTF_Body.009",
+        "BTTF_Body.010",
+        "BTTF_Body.011",
+        "BTTF_Body.012",
+        "BTTF_Body.013",
+        "BTTF_Body.014",
+        "BTTF_Body.015",
+        "BTTF_Body.016",
+        "BTTF_Body.017",
+        "BTTF_Body.018",
+        "BTTF_Body.023",
+        "BTTF_Body.024",
+        "BTTF_Body.025",
+        "BTTF_Body.026",
+        "BTTF_Body.027",
+        "BTTF_Mirror.041"
+      ],
+      "sourceCentre": [
+        0.30697309970855713,
+        0.0,
+        0.84440076071769
+      ],
+      "dimensions": {
+        "x": 2.863220012844281,
+        "y": 4.104974344899196,
+        "z": 11.04423764717577
+      },
+      "localY": 0.06329781347800223,
+      "localX": -0.0,
+      "bones": 9,
+      "maxVertexErrorMetres": 1.146518234114131e-06,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat",
+        "DR_Emission",
+        "DR_Glass"
+      ],
+      "animationMode": "wheels",
+      "framesPerMetre": 14.482950628357615,
+      "trackOffsetFromLoco": 0.0,
+      "fbxRoundTripMaxErrorMetres": 1.719260808386025e-06
+    },
+    {
+      "name": "front-truck",
+      "file": "front-truck.fbx",
+      "sourceObjects": [
+        "BTTF_Bogie",
+        "BTTF_WheelFront01",
+        "BTTF_WheelFront01.001",
+        "BTTF_WheelFront01.006",
+        "BTTF_Bogie.003"
+      ],
+      "sourceCentre": [
+        1.127257615327835,
+        3.8743019104003906e-07,
+        0.1541068572551012
+      ],
+      "dimensions": {
+        "x": 1.6686165362981153,
+        "y": 0.8921545976004537,
+        "z": 2.39578085316881
+      },
+      "localY": -1.5550190489118276,
+      "localX": -9.082867572985723e-07,
+      "bones": 4,
+      "maxVertexErrorMetres": 9.282179583806557e-07,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat",
+        "DR_BTTF_Loco_Mat.001"
+      ],
+      "animationMode": "wheels",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": 1.9230653159837672,
+      "fbxRoundTripMaxErrorMetres": 4.655271652609372e-07
+    },
+    {
+      "name": "tender",
+      "file": "tender.fbx",
+      "sourceObjects": [
+        "BTTF_Emission.001",
+        "BTTF_Spikes",
+        "BTTF_Tender"
+      ],
+      "sourceCentre": [
+        -3.5025911927223206,
+        8.940696716308594e-08,
+        0.9377144277095795
+      ],
+      "dimensions": {
+        "x": 3.1334902395553166,
+        "y": 3.5174057245488224,
+        "z": 7.52772833178819
+      },
+      "localY": 0.28206127064735576,
+      "localX": -2.0960463629967052e-07,
+      "bones": 1,
+      "maxVertexErrorMetres": 2.6656007498500226e-07,
+      "animated": false,
+      "materials": [
+        "DR_Emission_Tender",
+        "DR_BTTF_Tender_Mat"
+      ],
+      "animationMode": "wheels",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": -8.931097467143129,
+      "fbxRoundTripMaxErrorMetres": 6.419616624953051e-07
+    },
+    {
+      "name": "tender-truck-rear",
+      "file": "tender-truck-rear.fbx",
+      "sourceObjects": [
+        "BTTF_WheelFront01.004",
+        "BTTF_WheelFront01.002",
+        "BTTF_Tender_Bogie"
+      ],
+      "sourceCentre": [
+        -4.216773271560669,
+        0.00019027292728424072,
+        0.15302716754376888
+      ],
+      "dimensions": {
+        "x": 1.9481393404693275,
+        "y": 0.8848208632503357,
+        "z": 2.3946273289870406
+      },
+      "localY": -1.5575502607003622,
+      "localX": -0.00044607360015174884,
+      "bones": 3,
+      "maxVertexErrorMetres": 2.4445172136318537e-06,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat",
+        "DR_BTTF_Tender_Mat"
+      ],
+      "animationMode": "wheels",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": -10.605417485331383,
+      "fbxRoundTripMaxErrorMetres": 4.7520455837002373e-07
+    },
+    {
+      "name": "tender-truck-front",
+      "file": "tender-truck-front.fbx",
+      "sourceObjects": [
+        "BTTF_WheelFront01.003",
+        "BTTF_WheelFront01.005",
+        "BTTF_Tender_Bogie.001"
+      ],
+      "sourceCentre": [
+        -2.709180474281311,
+        0.00019027292728424072,
+        0.15302716754376888
+      ],
+      "dimensions": {
+        "x": 1.9481393404693275,
+        "y": 0.8848208632503357,
+        "z": 2.3946278879327374
+      },
+      "localY": -1.5575502607003622,
+      "localX": -0.00044607360015174884,
+      "bones": 3,
+      "maxVertexErrorMetres": 1.5207947280613271e-06,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat",
+        "DR_BTTF_Tender_Mat"
+      ],
+      "animationMode": "wheels",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": -7.0710347633972574,
+      "fbxRoundTripMaxErrorMetres": 4.2981520209650625e-07
+    },
+    {
+      "name": "mechanisms",
+      "file": "mechanisms.fbx",
+      "sourceObjects": [
+        "BTTF_Corkscrew",
+        "BTTF_Mirror.002",
+        "BTTF_Mirror.003",
+        "BTTF_Horns.001",
+        "BTTF_Body.001",
+        "BTTF_Mirror.001",
+        "BTTF_Spin.001",
+        "BTTF_Mirror.005",
+        "BTTF_Mirror.008",
+        "BTTF_Mirror.009",
+        "BTTF_Mirror.010",
+        "BTTF_Mirror.011",
+        "BTTF_Mirror.012",
+        "BTTF_Mirror.013",
+        "BTTF_Mirror.014",
+        "BTTF_Mirror.015",
+        "BTTF_Mirror.016",
+        "BTTF_Mirror.017",
+        "BTTF_Mirror.018",
+        "BTTF_Mirror.019",
+        "BTTF_Mirror.020",
+        "BTTF_Mirror.021",
+        "BTTF_Mirror.022",
+        "BTTF_Mirror.023",
+        "BTTF_Mirror.024",
+        "BTTF_Mirror.025",
+        "BTTF_Mirror.026",
+        "BTTF_Mirror.027",
+        "BTTF_Mirror.028",
+        "BTTF_Mirror.029",
+        "BTTF_Mirror.030",
+        "BTTF_Mirror.031",
+        "BTTF_Mirror.032"
+      ],
+      "sourceCentre": [
+        -0.14818698167800903,
+        2.9802322387695312e-08,
+        1.0794059336185455
+      ],
+      "dimensions": {
+        "x": 2.733036948757767,
+        "y": 2.9469147249094667,
+        "z": 4.098265586073074
+      },
+      "localY": 0.6142411611544079,
+      "localX": -6.986821209989017e-08,
+      "bones": 34,
+      "maxVertexErrorMetres": 7.6563552490861e-07,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat"
+      ],
+      "animationMode": "ambient",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": -1.0670719111088425,
+      "fbxRoundTripMaxErrorMetres": 8.344650268554688e-07
+    },
+    {
+      "name": "tender-mechanisms",
+      "file": "tender-mechanisms.fbx",
+      "sourceObjects": [
+        "BTTF_Blade03.001",
+        "BTTF_Blade02.001",
+        "BTTF_Blade04.001",
+        "BTTF_Blade05.001",
+        "BTTF_Blade01.001",
+        "BTTF_Blade02",
+        "BTTF_Blade03",
+        "BTTF_Blade04",
+        "BTTF_Blade05",
+        "BTTF_Blade01"
+      ],
+      "sourceCentre": [
+        -3.2141366004943848,
+        0.004984378814697266,
+        1.0181787312030792
+      ],
+      "dimensions": {
+        "x": 2.6476684738035163,
+        "y": 0.5119751143778798,
+        "z": 0.6504149242975105
+      },
+      "localY": 0.4707008320150612,
+      "localX": -0.011685318737282431,
+      "bones": 11,
+      "maxVertexErrorMetres": 1.7530251943889549e-06,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Tender_Mat"
+      ],
+      "animationMode": "ambient",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": -8.25484793300314,
+      "fbxRoundTripMaxErrorMetres": 2.4755667027420714e-07
+    },
+    {
+      "name": "accordion",
+      "file": "accordion.fbx",
+      "sourceObjects": [
+        "BTTF_Accordion "
+      ],
+      "sourceCentre": [
+        0.7658362984657288,
+        2.9802322387695312e-08,
+        1.1822304725646973
+      ],
+      "dimensions": {
+        "x": 0.915801502719188,
+        "y": 0.6460383794915733,
+        "z": 1.1046206253919897
+      },
+      "localY": 0.8553017940374787,
+      "localX": -6.986821209989017e-08,
+      "bones": 93,
+      "maxVertexErrorMetres": 4.2146848510894035e-08,
+      "animated": true,
+      "materials": [
+        "DR_BTTF_Loco_Mat"
+      ],
+      "animationMode": "ambient",
+      "framesPerMetre": 25.2657211454296,
+      "trackOffsetFromLoco": 1.0757534556715265,
+      "fbxRoundTripMaxErrorMetres": 1.0746994405508303e-07
+    }
+  ],
+  "materials": {
+    "DR_BTTF_Loco_Mat": {
+      "name": "DR_BTTF_Loco_Mat",
+      "roughness": 0.4212598502635956,
+      "metallic": 0.5196850299835205,
+      "albedo": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "albedoMap": "BTTF_dif_png_001.png"
+    },
+    "DR_Emission": {
+      "name": "DR_Emission",
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "albedo": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "albedoMap": "BTTF_dif_jpg_001.png",
+      "emissiveMap": "BTTF_dif_jpg_001.png"
+    },
+    "DR_Emission_Tender": {
+      "name": "DR_Emission_Tender",
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "albedo": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "albedoMap": "BTTF_Tender_dif_png.png",
+      "emissiveMap": "BTTF_Tender_dif_png.png"
+    },
+    "DR_Glass": {
+      "name": "DR_Glass",
+      "roughness": 0.15,
+      "metallic": 0.0,
+      "albedo": [
+        0.3,
+        0.4,
+        0.45
+      ],
+      "opacity": 0.28
+    },
+    "DR_BTTF_Tender_Mat": {
+      "name": "DR_BTTF_Tender_Mat",
+      "roughness": 0.4212598502635956,
+      "metallic": 0.5196850299835205,
+      "albedo": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "albedoMap": "BTTF_Tender_dif_png.png"
+    },
+    "DR_BTTF_Loco_Mat.001": {
+      "name": "DR_BTTF_Loco_Mat.001",
+      "roughness": 0.4212598502635956,
+      "metallic": 0.5196850299835205,
+      "albedo": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "albedoMap": "BTTF_dif_png_002.png"
+    }
+  },
+  "animationPreserved": {
+    "BTTF_Wheel01": "rigid",
+    "BTTF_Rod01": "rigid",
+    "BTTF_Rod02": "rigid",
+    "BTTF_Wheel02": "rigid",
+    "BTTF_Wheel03": "rigid",
+    "BTTF_Rod_01": "rigid",
+    "BTTF_Rod02.001": "rigid",
+    "BTTF_Rod03": "rigid",
+    "BTTF_WheelFront01": "rigid",
+    "BTTF_WheelFront01.001": "rigid",
+    "BTTF_WheelFront01.006": "rigid",
+    "BTTF_WheelFront01.004": "rigid",
+    "BTTF_WheelFront01.002": "rigid",
+    "BTTF_WheelFront01.003": "rigid",
+    "BTTF_WheelFront01.005": "rigid",
+    "BTTF_Corkscrew": "rigid",
+    "BTTF_Mirror.002": "rigid",
+    "BTTF_Mirror.003": "rigid",
+    "BTTF_Horns.001": "rigid",
+    "BTTF_Body.001": "rigid",
+    "BTTF_Mirror.001": "rigid",
+    "BTTF_Spin.001": "rigid",
+    "BTTF_Mirror.005": "rigid",
+    "BTTF_Mirror.008": "rigid",
+    "BTTF_Mirror.009": "rigid",
+    "BTTF_Mirror.010": "rigid",
+    "BTTF_Mirror.011": "rigid",
+    "BTTF_Mirror.012": "rigid",
+    "BTTF_Mirror.013": "rigid",
+    "BTTF_Mirror.014": "rigid",
+    "BTTF_Mirror.015": "rigid",
+    "BTTF_Mirror.016": "rigid",
+    "BTTF_Mirror.017": "rigid",
+    "BTTF_Mirror.018": "rigid",
+    "BTTF_Mirror.019": "rigid",
+    "BTTF_Mirror.020": "rigid",
+    "BTTF_Mirror.021": "rigid",
+    "BTTF_Mirror.022": "rigid",
+    "BTTF_Mirror.023": "rigid",
+    "BTTF_Mirror.024": "rigid",
+    "BTTF_Mirror.025": "rigid",
+    "BTTF_Mirror.026": "rigid",
+    "BTTF_Mirror.027": "rigid",
+    "BTTF_Mirror.028": "rigid",
+    "BTTF_Mirror.029": "rigid",
+    "BTTF_Mirror.030": "rigid",
+    "BTTF_Mirror.031": "rigid",
+    "BTTF_Mirror.032": "rigid",
+    "BTTF_Blade03.001": "rigid",
+    "BTTF_Blade02.001": "rigid",
+    "BTTF_Blade04.001": "rigid",
+    "BTTF_Blade05.001": "rigid",
+    "BTTF_Blade01.001": "rigid",
+    "BTTF_Blade02": "rigid",
+    "BTTF_Blade03": "rigid",
+    "BTTF_Blade04": "rigid",
+    "BTTF_Blade05": "rigid",
+    "BTTF_Blade01": "rigid",
+    "BTTF_Accordion ": "deforming"
+  }
+}
