@@ -1,0 +1,44 @@
+{
+  "refs": [
+    {
+      "id": "{7065dfee-2714-409c-ad41-9e0514f8ca56}",
+      "parent": "{c8e07303-058e-4d89-84b9-6a887744bf70}",
+      "url": "atp:/mallard-three-part-20261126/mallard-three-loco.fbx",
+      "old": "atp:/trainset-wheel-speed-20261127/wheel-sync-track-speed.js",
+      "animation": {
+        "url": "atp:/mallard-three-part-20261126/mallard-three-loco.fbx",
+        "fps": 0
+      },
+      "clip": "atp:/new-crompton-moor/mallard-rolling/loco-6435a8a89cf6ed0d.fbx",
+      "end": 1379,
+      "rate": 9.452222262874004
+    },
+    {
+      "id": "{bb5dd812-e6d3-4380-b68b-8789cb03a9c2}",
+      "parent": "{d752fd2a-bcde-4a17-8523-f32837281fa0}",
+      "url": "atp:/mallard-three-part-20261126/mallard-three-bogie.fbx",
+      "old": "atp:/trainset-wheel-speed-20261127/wheel-sync-track-speed.js",
+      "animation": {
+        "url": "atp:/mallard-three-part-20261126/mallard-three-bogie.fbx",
+        "fps": 0
+      },
+      "clip": "atp:/mallard-three-part-20261126/mallard-three-bogie.fbx",
+      "end": 59,
+      "rate": 10.469112839601072
+    },
+    {
+      "id": "{986b556c-5a86-49c5-8a2f-98a0d8384735}",
+      "parent": "{4d697fa5-a85c-41e9-9912-54728e890929}",
+      "url": "atp:/new-crompton-moor/tender-user-fix-20261203/tender.fbx",
+      "old": "atp:/trainset-wheel-speed-20261127/wheel-sync-track-speed.js",
+      "animation": {
+        "url": "atp:/mallard-three-part-20261126/mallard-three-tender.fbx",
+        "fps": 0
+      },
+      "clip": "atp:/mallard-three-part-20261126/mallard-three-tender.fbx",
+      "end": 59,
+      "rate": 8.451602458237796
+    }
+  ],
+  "script": "atp:/new-crompton-moor/mallard-rolling/sync-f294ead20736b007.js"
+}
