@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "name": "BTTF",
+  "number": null,
+  "autoStart": true,
+  "route": "Automatic",
+  "speed": 22,
+  "acceleration": 0.5,
+  "dwell": 10,
+  "parts": [
+    {
+      "role": "engine",
+      "name": "NCM v3 keeper BTTF / BTTF Train / locomotive frame",
+      "offset": 0,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/locomotive.fbx",
+          "lastFrame": 60,
+          "framesPerMetre": 14.482950628357615
+        },
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/accordion.fbx",
+          "lastFrame": 60,
+          "fps": 24
+        },
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/mechanisms.fbx",
+          "lastFrame": 60,
+          "fps": 24
+        }
+      ]
+    },
+    {
+      "role": "engine.bogie.front",
+      "name": "NCM v3 keeper BTTF / BTTF Train / front-truck frame",
+      "offset": 1.923095703125,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/front-truck.fbx",
+          "lastFrame": 60,
+          "framesPerMetre": 25.2657211454296
+        }
+      ]
+    },
+    {
+      "role": "tender",
+      "name": "NCM v3 keeper BTTF / BTTF Train / tender frame",
+      "offset": -8.93109130859375,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/tender-mechanisms.fbx",
+          "lastFrame": 60,
+          "fps": 24
+        }
+      ],
+      "refreshModel": "atp:/new-crompton-moor/bttf-train-20261204/tender.fbx"
+    },
+    {
+      "role": "tender.bogie.front",
+      "name": "NCM v3 keeper BTTF / BTTF Train / tender-truck-front frame",
+      "offset": -7.071044921875,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/tender-truck-front.fbx",
+          "lastFrame": 60,
+          "framesPerMetre": 25.2657211454296
+        }
+      ]
+    },
+    {
+      "role": "tender.bogie.rear",
+      "name": "NCM v3 keeper BTTF / BTTF Train / tender-truck-rear frame",
+      "offset": -10.60540771484375,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/bttf-train-20261204/tender-truck-rear.fbx",
+          "lastFrame": 60,
+          "framesPerMetre": 25.2657211454296
+        }
+      ]
+    }
+  ],
+  "marker": "NCM BTTF keeper second service / control marker"
+}

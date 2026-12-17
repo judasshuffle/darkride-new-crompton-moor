@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "name": "Mallard",
+  "number": "4468",
+  "autoStart": true,
+  "route": "Automatic",
+  "speed": 22,
+  "acceleration": 0.5,
+  "dwell": 10,
+  "parts": [
+    {
+      "role": "engine",
+      "name": "Mallard permanent follower Locomotive",
+      "offset": 0,
+      "clips": [
+        {
+          "asset": "atp:/new-crompton-moor/mallard-rolling/loco-6435a8a89cf6ed0d.fbx",
+          "lastFrame": 1379,
+          "framesPerMetre": 9.452222262874004
+        }
+      ]
+    },
+    {
+      "role": "engine.bogie.front",
+      "name": "Mallard permanent follower Front bogie",
+      "offset": 5.23333740234375,
+      "clips": [
+        {
+          "asset": "atp:/mallard-three-part-20261126/mallard-three-bogie.fbx",
+          "lastFrame": 59,
+          "framesPerMetre": 10.469112839601072
+        }
+      ]
+    },
+    {
+      "role": "tender",
+      "name": "Mallard permanent follower Tender",
+      "offset": -11.15557861328125,
+      "clips": [
+        {
+          "asset": "atp:/mallard-three-part-20261126/mallard-three-tender.fbx",
+          "lastFrame": 59,
+          "framesPerMetre": 8.451602458237796
+        }
+      ]
+    },
+    {
+      "role": "coach.2",
+      "name": "NCM Mallard native carriage / 02 / carrier",
+      "offset": -51.06439208984375,
+      "clips": []
+    },
+    {
+      "role": "coach.2.bogie.front",
+      "name": "NCM Mallard native carriage / 02 / front-bogie-follower",
+      "offset": -43.01177978515625,
+      "clips": []
+    },
+    {
+      "role": "coach.2.bogie.rear",
+      "name": "NCM Mallard native carriage / 02 / rear-bogie-follower",
+      "offset": -59.1170654296875,
+      "clips": []
+    },
+    {
+      "role": "coach.3",
+      "name": "NCM Mallard native carriage / 03 / carrier",
+      "offset": -75.0084228515625,
+      "clips": []
+    },
+    {
+      "role": "coach.3.bogie.front",
+      "name": "NCM Mallard native carriage / 03 / front-bogie-follower",
+      "offset": -66.955810546875,
+      "clips": []
+    },
+    {
+      "role": "coach.3.bogie.rear",
+      "name": "NCM Mallard native carriage / 03 / rear-bogie-follower",
+      "offset": -83.06103515625,
+      "clips": []
+    },
+    {
+      "role": "coach.4",
+      "name": "NCM Mallard native carriage / 04 / carrier",
+      "offset": -98.952392578125,
+      "clips": []
+    },
+    {
+      "role": "coach.4.bogie.front",
+      "name": "NCM Mallard native carriage / 04 / front-bogie-follower",
+      "offset": -90.8997802734375,
+      "clips": []
+    },
+    {
+      "role": "coach.4.bogie.rear",
+      "name": "NCM Mallard native carriage / 04 / rear-bogie-follower",
+      "offset": -107.00506591796875,
+      "clips": []
+    },
+    {
+      "role": "hud",
+      "name": "NCM Mallard rail driver",
+      "offset": -27.12042236328125,
+      "clips": []
+    },
+    {
+      "role": "coach.1",
+      "name": "Trainset Mark3 01 body frame",
+      "offset": -27.12042236328125,
+      "clips": []
+    },
+    {
+      "role": "coach.1.bogie.front",
+      "name": "Trainset Mark3 01 front bogie frame",
+      "offset": -19.06781005859375,
+      "clips": []
+    },
+    {
+      "role": "coach.1.bogie.rear",
+      "name": "Trainset Mark3 01 rear bogie frame",
+      "offset": -35.17303466796875,
+      "clips": []
+    }
+  ],
+  "marker": "NCM Mallard continuous server controller",
+  "coachPrefix": "NCM Mallard native carriage / ",
+  "lookupPoint": {
+    "x": 1680,
+    "y": 8138,
+    "z": -780
+  }
+}
