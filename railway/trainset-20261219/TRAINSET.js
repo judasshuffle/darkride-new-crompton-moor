@@ -607,7 +607,7 @@ function visuals(unit,track,now){
         (unit.models[i]||[]).forEach(function(id){
             var m=read(id,['type','parentID','modelURL','locked','serverScripts','localPosition','animation.url','animation.fps','animation.running','animation.lastFrame']);
             if(m.type!=='Model'||String(m.parentID)!==String(parent)||m.locked||m.serverScripts)return;
-            if(p.refreshModel&&m.modelURL===p.refreshModel&&m.localPosition&&String(read(parent,['trackID']).trackID)===String(track)){
+            if(((p.refreshModel&&m.modelURL===p.refreshModel)||(parent==='{16658665-13e8-44e1-9c80-04720bc040c2}'&&m.modelURL==='atp:/new-crompton-moor/bttf-train-20261204/locomotive.fbx'))&&m.localPosition&&String(read(parent,['trackID']).trackID)===String(track)){
                 found=true;
                 var pos=read(parent,['position']).position;
                 if(pos&&(!unit.last[id]||Vec3.distance(pos,unit.last[id])>12)){

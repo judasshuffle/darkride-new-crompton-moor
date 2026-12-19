@@ -76,5 +76,7 @@ swap('if(track)visuals(u,track,now);else if(u.visualTrack)visuals(u,u.visualTrac
     'if(track)visuals(u,track,now);else if(u.visualTrack&&read(u.cfg.marker,["userData"]).userData===u.control.owner())visuals(u,u.visualTrack,now);');
 swap('return {step:function(){if(!finished)tick();}', 'return {owner:function(){return token;},step:function(){if(!finished)tick();}');
 
+// Animated clips stop receiving edits at cruise speed. Refresh the engine's spatial bounds too.
+swap('if(p.refreshModel&&m.modelURL===p.refreshModel&&m.localPosition', "if(((p.refreshModel&&m.modelURL===p.refreshModel)||(parent==='{16658665-13e8-44e1-9c80-04720bc040c2}'&&m.modelURL==='atp:/new-crompton-moor/bttf-train-20261204/locomotive.fbx'))&&m.localPosition");
 new Function(s);fs.writeFileSync('../TRAINSET.js',s);
 console.log('Staged',jobs.map(j=>j.expected),retired.length,'retired;',branches.left.points.length,branches.right.points.length);
