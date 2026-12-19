@@ -14,3 +14,9 @@ The first paragraph describes the launch version at commit 2d80de5. The controll
 - Live: the single-HUD patch updated both boards and restricted the old Mallard panel to riders. It targets the installed floor ID and original script hashes, not a fresh installation. Arrival times are estimates. Judas saw the BTTF estimate and travelled aboard the cab.
 - The body was missing despite the moving floor. Judas confirmed it reappeared after the temporary [body refresh](./REFRESH-BTTF-BODY.js). That diagnostic is limited to this run and ends automatically. Long-term visibility is not yet verified.
 - Offline checks: run node signal-box/test-cab.cjs, node signal-box/test-boards.cjs and node signal-box/single-hud.cjs. The latter two regenerate installer files. These files are historical deployment records, not automatic restart scripts.
+
+## Bogie visibility checkpoint
+
+Judas confirmed the missing BTTF bogies reappeared with the [live companion](./REFRESH-LOWER-MODELS.js). It supplements only the December 19 service IDs, refreshing 14 models not already covered by that controller. Do not start a duplicate.
+
+The integrated controller now covers all 25 lower railway models (8 BTTF, 17 Mallard), including bodies nested under carriage floors. It was tested offline, not deployed. The original high-level Mallard is excluded. The existing launch and restart caveats still apply. Run node signal-box/test-shells.cjs with the same private snapshot as the replay test.
