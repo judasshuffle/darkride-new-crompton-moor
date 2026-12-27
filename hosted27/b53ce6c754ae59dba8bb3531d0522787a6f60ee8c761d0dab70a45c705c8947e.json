@@ -1,0 +1,18 @@
+{
+  "materialVersion": 1,
+  "materials": [
+    {
+      "name": "cube-pattern-wooden-floor",
+      "model": "hifi_pbr",
+      "albedo": [
+        1,
+        1,
+        1
+      ],
+      "albedoMap": "a423b19a285c20d5857efe2fc626b231d8cb807a156a5f9416903754c641dd29.png",
+      "normalMap": "8832c6cab95c45a8ebf0bebfcf663824fbc55e57df65f7b7db5ae4d7e9518f76.png",
+      "roughnessMap": "70871c5a64053baff7dba97bd7da5011ed24676ad803cd6c101316997f248261.png",
+      "metallicMap": "f34f2b58e25d537d86e7690271f9183cd4cc518cb7d019e820f8b910ad37c6c2.png"
+    }
+  ]
+}

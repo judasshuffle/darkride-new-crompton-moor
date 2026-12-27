@@ -1,0 +1,18 @@
+{
+  "materialVersion": 1,
+  "materials": [
+    {
+      "name": "sandstone-base-textures",
+      "model": "hifi_pbr",
+      "albedo": [
+        1,
+        1,
+        1
+      ],
+      "albedoMap": "c18d25931413a864094b2f33328936d1ea7c3e8fe1972e16694cf6e7d32f6fa2.png",
+      "normalMap": "e9cabda8c78681f77c42b3ed330a5b0dc6cb3eab06722638539ddc8ac0277e6d.png",
+      "roughnessMap": "2778bee6be9eacfbc55c329c0f58f6909d1c093382f7df942d9cfe83f720241a.png",
+      "metallicMap": "f34f2b58e25d537d86e7690271f9183cd4cc518cb7d019e820f8b910ad37c6c2.png"
+    }
+  ]
+}
