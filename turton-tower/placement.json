@@ -1,0 +1,28 @@
+{
+  "entity": {
+    "type": "Model",
+    "name": "NCM Turton Tower | Open House",
+    "position": {
+      "x": 2272.8068488489266,
+      "y": 8087.878005523682,
+      "z": -383.74760215200524
+    },
+    "rotation": {
+      "x": 0,
+      "y": -0.026378859254658164,
+      "z": 0,
+      "w": 0.9996520173462478
+    },
+    "dimensions": {
+      "x": 37.669151306152344,
+      "y": 16.22001075744629,
+      "z": 29.047460556030273
+    },
+    "collisionless": false,
+    "shapeType": "static-mesh",
+    "dynamic": false,
+    "visible": true
+  },
+  "source": "OpenStreetMap way/73904577",
+  "sha256": "6d920fe432c82b61a696632be7235532b1b7a0e6e0016769cd556d8b4677be6d"
+}
