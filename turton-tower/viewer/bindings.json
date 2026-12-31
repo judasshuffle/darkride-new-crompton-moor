@@ -1,0 +1,160 @@
+{
+  "Gritstone": {
+    "name": "Turton Gritstone",
+    "model": "hifi_pbr",
+    "albedoMap": "wall-basecolor.png",
+    "albedo": [
+      0.7493,
+      0.7493,
+      0.762
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wall-normal.png",
+    "roughnessMap": "wall-roughness.png"
+  },
+  "Honey": {
+    "name": "Turton Honey",
+    "model": "hifi_pbr",
+    "albedoMap": "wall-basecolor.png",
+    "albedo": [
+      0.8932,
+      0.8984,
+      0.9137
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wall-normal.png",
+    "roughnessMap": "wall-roughness.png"
+  },
+  "Slate": {
+    "name": "Turton Slate",
+    "model": "hifi_pbr",
+    "albedoMap": "slate.png",
+    "albedo": [
+      0.7745,
+      0.7683,
+      0.7557
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE"
+  },
+  "Umber": {
+    "name": "Turton Umber",
+    "model": "hifi_pbr",
+    "albedoMap": "wall-basecolor.png",
+    "albedo": [
+      0.7683,
+      0.6814,
+      0.6668
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wall-normal.png",
+    "roughnessMap": "wall-roughness.png"
+  },
+  "Oak": {
+    "name": "Turton Oak",
+    "model": "hifi_pbr",
+    "albedoMap": "wood-basecolor.png",
+    "albedo": [
+      0.6124,
+      0.4972,
+      0.4222
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wood-normal.png",
+    "roughnessMap": "wood-roughness.png"
+  },
+  "Dressings": {
+    "name": "Turton Dressings",
+    "model": "hifi_pbr",
+    "albedoMap": "stone-basecolor.png",
+    "albedo": [
+      0.9238,
+      0.9723,
+      1.0
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "stone-normal.png",
+    "roughnessMap": "stone-roughness.png"
+  },
+  "Iron": {
+    "name": "Turton Iron",
+    "model": "hifi_pbr",
+    "albedoMap": "metal-basecolor.png",
+    "albedo": [
+      0.4919,
+      0.4919,
+      0.4812
+    ],
+    "metallic": 1,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "metal-normal.png",
+    "roughnessMap": "metal-roughness.png"
+  },
+  "Floor": {
+    "name": "Turton Floor",
+    "model": "hifi_pbr",
+    "albedoMap": "wood-basecolor.png",
+    "albedo": [
+      1.0,
+      0.9188,
+      0.7745
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wood-normal.png",
+    "roughnessMap": "wood-roughness.png"
+  },
+  "Oak door": {
+    "name": "Turton Oak door",
+    "model": "hifi_pbr",
+    "albedoMap": "wood-basecolor.png",
+    "albedo": [
+      0.9816,
+      0.8392,
+      0.7026
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "wood-normal.png",
+    "roughnessMap": "wood-roughness.png"
+  },
+  "Grey": {
+    "name": "Turton Grey",
+    "model": "hifi_pbr",
+    "albedoMap": "stone-basecolor.png",
+    "albedo": [
+      0.6741,
+      0.6668,
+      0.6518
+    ],
+    "metallic": 0,
+    "roughness": 0.84,
+    "opacity": 1,
+    "cullFaceMode": "CULL_NONE",
+    "normalMap": "stone-normal.png",
+    "roughnessMap": "stone-roughness.png"
+  }
+}
